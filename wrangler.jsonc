@@ -1,0 +1,8 @@
+// コマンドで設置する場合だけ使います（管理画面に貼り付ける手順では不要）
+{
+  "name": "nippo",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "d1_databases": [{ "binding": "DB", "database_name": "nippo", "database_id": "ここにD1のID" }],
+  "triggers": { "crons": ["*/5 * * * *"] }
+}

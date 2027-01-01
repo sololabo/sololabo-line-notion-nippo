@@ -1,0 +1,20 @@
+{
+  "name": "sololabo-line-notion-nippo",
+  "version": "1.6.0",
+  "private": false,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "stage-a": "node scripts/stage-a.mjs",
+    "set-secret": "node scripts/set-secret.mjs",
+    "mock-line": "node scripts/mock-line.mjs",
+    "create-notion-db": "node scripts/create-notion-db.mjs"
+  },
+  "devDependencies": {
+    "miniflare": "^4"
+  },
+  "license": "MIT"
+}
